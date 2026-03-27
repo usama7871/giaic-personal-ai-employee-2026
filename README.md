@@ -36,8 +36,8 @@ Before starting, ensure you have the following installed on your machine:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/usama7871/giaic-hack0-personal-ai-employee.git
-cd giaic-hack0-personal-ai-employee
+git clone https://github.com/usama7871/giaic-personal-ai-employee-2026.git
+cd giaic-personal-ai-employee-2026
 ```
 
 ### 2. Install Python Dependencies

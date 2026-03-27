@@ -1,0 +1,16 @@
+.env
+.env.local
+token.json
+credentials.json
+__pycache__/
+*.db
+whatsapp_session/
+node_modules/
+venv/
+credentials.json
+crm.db
+token.json
+.obsidian/
+AI_Employee_Vault/Inbox/queue/
+AI_Employee_Vault/Inbox/processed/
+AI_Employee_Vault/Inbox/error/

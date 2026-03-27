@@ -1,0 +1,24 @@
+# MCP Tools Configuration
+tools:
+  - name: "send_email"
+    description: "Send an official email to a client or team member."
+    requires_approval: true
+    parameters:
+      to: "string"
+      subject: "string"
+      body: "string"
+  
+  - name: "reply_whatsapp"
+    description: "Send a WhatsApp message via Twilio."
+    requires_approval: true
+    parameters:
+      to: "string"
+      message: "string"
+
+  - name: "update_ticket"
+    description: "Update a ticket status in the CRM database."
+    requires_approval: true
+    parameters:
+      ticket_id: "number"
+      status: "string"
+      note: "string"

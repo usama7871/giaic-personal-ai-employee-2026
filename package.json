@@ -1,0 +1,23 @@
+{
+  "name": "giaic-hack0-personal-ai-employee",
+  "version": "1.0.0",
+  "description": "[![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)\r [![FastAPI](https://img.shields.io/badge/FastAPI-Framework-green.svg)](https://fastapi.tiangolo.com/)\r [![MCP](https://img.shields.io/badge/MCP-Compatible-orange.svg)](https://modelcontextprotocol.io/)\r [![Obsidian](https://img.shields.io/badge/Obsidian-Memory-purple.svg)](https://obsidian.md/)",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/usama7871/giaic-hack0-personal-ai-employee.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/usama7871/giaic-hack0-personal-ai-employee/issues"
+  },
+  "homepage": "https://github.com/usama7871/giaic-hack0-personal-ai-employee#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}

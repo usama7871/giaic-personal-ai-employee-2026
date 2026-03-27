@@ -1,0 +1,12 @@
+channels:
+  - filesystem
+  - gmail
+  - whatsapp
+  - web
+engine: 'gemini'
+payment_threshold: 50000
+db_url: 'sqlite:///crm.db'
+vault_path: './AI_Employee_Vault'
+log_level: 'INFO'
+prompts:
+  system: "You are a helpful AI employee. You have access to tools and a CRM database."
